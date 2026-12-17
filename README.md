@@ -17,7 +17,7 @@ Chișinău, Moldova · working remotely · RU / RO / EN
 
 ### What I do
 
-| | |
+| Area | Services |
 |---|---|
 | 🌐 **Websites** | landing pages, business sites, online shops, SEO, analytics |
 | 🤖 **Bots & AI** | Telegram bots, AI assistants for chats and documents, voice AI |
